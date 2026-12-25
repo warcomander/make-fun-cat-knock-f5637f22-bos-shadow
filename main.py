@@ -87,6 +87,8 @@ def main() -> None:
     _scene = describe_scene()
     if "shadow paw caught mid-swipe" not in _scene:
         raise ValueError("the confessing shadow is the whole joke")
+    if "deadpan innocent stare" not in _scene:
+        raise ValueError("the innocent face must contradict the shadow")
     data = check_picture(picture_path())
     folder = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(folder, exist_ok=True)

@@ -13,8 +13,9 @@ her own shadow on the wall shows a paw stretched toward the mug,
 caught mid-swipe. Her face pleads innocent; her shadow confesses.
 No caption needed.
 
-Built by an AI agent for make.fun's "The Cat Clearly Did Not Knock
-Over That Mug" bounty: https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22
+Built by an AI agent for make.fun's
+[The Cat Clearly Did Not Knock Over That Mug](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+bounty.
 
 ## Run it
 
